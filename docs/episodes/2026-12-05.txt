@@ -1,0 +1,39 @@
+Good morning. It's Saturday, December 5, 2026. Today: an AI-driven slide on Wall Street, a surprise contraction in US jobs just days before the Fed decides, cooling Philippine inflation, and a jumbo rate hike from the Reserve Bank of India.
+
+Start with markets. Wall Street closed sharply lower, led by technology. The Dow Jones Industrial Average finished at about 50,761, down 0.8 percent. The S&P 500 ended near 7,297, down 1.5 percent. The Nasdaq Composite took the worst of it, closing around 24,187, down 2.4 percent.
+
+The trigger was fresh doubt about returns on artificial intelligence spending, after reports that OpenAI fell short of its revenue targets by nearly 20 percent. Chip stocks were hit hardest. Nvidia closed at 138.81 dollars, down 7.8 percent, with AMD, Broadcom and Intel also tumbling. Oracle was another casualty: its five-year credit default swaps widened to a new peak and its bond yields hit record highs, a sign that credit investors are now questioning the AI build-out, not just equity investors.
+
+Nvidia also has a governance problem. The company told the SEC it cannot file its quarterly 10-Q report on time and is investigating a former sales chief over a relationship with a customer. Chief executive Jensen Huang, grilled by senators this week over his affair with a former Megaspeed executive suspected of being a Chinese spy, will testify again on December 10 at a closed-door House Intelligence Committee hearing. President Trump defended him, saying he "saw nothing criminal" and calling chips "the most powerful weapon in the world."
+
+Across the rest of big tech: Microsoft fell 3.7 percent to 450 dollars, Tesla dropped 3.3 percent to about 411, Alphabet lost 2.2 percent to about 285, Amazon fell 1.7 percent to about 255, while Apple and Meta were nearly flat, down 0.3 percent each at about 346 and 626 dollars.
+
+Safe havens caught the flows. The US 10-year Treasury yield fell 5 basis points to 5.02 percent. Gold jumped almost 3 percent, while bitcoin slid on fears that advancing AI could eventually threaten the encryption underpinning crypto. Oil fell after weak US employment data and a build in crude inventories.
+
+On central banks: US payrolls unexpectedly fell by 6,000 in November, against forecasts of a 90,000 gain. Yet economists still expect the Federal Reserve to hike at next week's meeting, with Reuters reporting expectations of two more hikes in 2027. Why it matters: the Fed is prioritising inflation over a visibly weakening labour market, and that keeps the 10-year above 5 percent and pressure on emerging-market currencies, including the peso.
+
+Now to the Philippines. The PSEi fell 1.74 percent to 5,545, breaking below 5,600 on economic worries. The peso weakened slightly, at 64.08 to the dollar.
+
+The big domestic number: inflation eased to 7.4 percent in November, helped by earlier rate hikes and retreating oil. Analysts now expect the Bangko Sentral ng Pilipinas to turn less hawkish, with ING saying the softer print lowers the risk of aggressive hikes, though more moves are still likely. UOB says the tightening path remains in focus. Why it matters: a slower BSP is the single biggest swing factor for Philippine equities and borrowing costs into 2027.
+
+Less encouraging: the OECD cut its 2026 Philippine growth forecast to 2.5 percent, and Inquirer reports that Philippine dollar bonds are not yet pricing downside risks. On politics, Vice President Sara Duterte took the stand at her impeachment trial, blaming missing documents for errors in her wealth disclosures and attributing Davao properties to her parents' separation. Separately, the International Criminal Court heard testimony from a former UN investigator who said he did not believe Rodrigo Duterte's denials about death squads. In corporate news, Ayala has earmarked another 5 billion pesos for Ayala Land share purchases, and the BSP says there is sufficient cash supply for Christmas.
+
+Turning to India. Indian markets snapped a three-day losing run. The Sensex rose 0.5 percent, or about 430 points, to close near 83,797. The Nifty 50 added 0.2 percent to about 25,699, led by banks and IT. The rupee firmed 0.8 percent to 92.25 to the dollar.
+
+The driver was the Reserve Bank of India, which delivered a bigger-than-forecast half-point repo rate hike. Bonds fell on the decision, but equities recovered sharply, reading the move as decisive on inflation. Why it matters: a 50-basis-point hike supports the rupee but will bite on rate-sensitive sectors, with analysts already warning of weaker housing demand.
+
+The RBI also announced its Payments Vision 2028, a roadmap for India's digital payments ecosystem, imposed curbs on two Maharashtra cooperative banks, and eased funding rules to let banks raise money through general-purpose bonds.
+
+Elsewhere, the official line from the statistics ministry is that India's economy remains resilient, with manufacturing and services driving second-quarter growth. On capital markets, payments firm Razorpay is heading for an IPO, planning to spend 63 percent of its 2,700 crore rupee proceeds on technology and operating costs. State-backed IREDA approved a 2,994 crore rupee fundraise via a qualified institutional placement. And the Income Tax Department has issued uniform procedures for foreign investors claiming tax treaty benefits, which should reduce friction for inbound flows.
+
+Now to the world. A US Air Force F-16 crashed near the Strait of Hormuz. The pilot was rescued, and President Trump said he is "in good shape." Investigators are determining whether it was enemy fire or technical failure. Why it matters: Hormuz carries a large share of seaborne oil, so any escalation there is a direct energy-price risk, even though crude fell on Friday.
+
+In Russia, officials say five people were killed in an explosion at a nuclear weapons development and research centre, insisting there is "no threat." Separately, the UK and France condemned Moscow's claims of a leaked call between their leaders as "a new low," and both summoned Russian ambassadors.
+
+On Gaza, the rights group Euro-Med Human Rights Monitor is urging an investigation into suspected Israeli looting, alleging metals from Gaza's rubble are being exported to Europe. Rights groups also report a Palestinian prisoner died of medical neglect, the 93rd death in Israeli custody since the war began.
+
+In Washington, former national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. And on the industrial side, TSMC added 100 billion dollars to its Arizona chipmaking build-out, taking the total to 265 billion.
+
+Two market structure notes: five US stock exchanges, including the Nasdaq, launch round-the-clock share trading starting Sunday. And Nasdaq will pay 8 million dollars to settle SEC charges over more than 50 microcap IPO applications. Finally, the OECD raised its global growth forecast but warned the world economy's buffers are "wearing thin," and that an AI sell-off could hamper growth.
+
+That's your Morning Briefing. Have a good weekend.
